@@ -36,13 +36,18 @@ export default function DonatePage() {
                 asChild
               >
                 <a
-                  href={siteContent.links.donationInquiry}
+                  href="https://www.zeffy.com/en-US/donation-form/support-housing-education-in-nyc"
                 >
-                  Ask About Donating
+                  Donate with Zeffy
                 </a>
               </Button>
               <p className="text-sm text-white mt-4">
-                Email the Foundation for current donation options. No payment is collected on this page.
+                You’ll continue to Zeffy to make a one-time or monthly gift.
+              </p>
+              <p className="text-sm text-white mt-3">
+                <a className="underline underline-offset-4 hover:no-underline" href={siteContent.links.donationInquiry}>
+                  Questions about giving?
+                </a>
               </p>
             </CardContent>
           </Card>
