@@ -3,8 +3,12 @@ import { Button } from "@/components/ui/button"
 import { Calendar, Clock } from "lucide-react"
 import { eventsPage } from "@/app/content/site"
 import { WorkshopAnnouncement } from "@/components/WorkshopAnnouncement"
+import { shelterSurveyUrl } from "@/lib/shelter-survey"
+
+export const dynamic = "force-dynamic"
 
 export default function EventsPage() {
+  const surveyOpen = Boolean(shelterSurveyUrl())
   const upcomingEvents = eventsPage.upcoming.filter((event) => new Date(event.date).getTime() >= Date.now())
   return (
     <div className="min-h-screen py-12">
@@ -60,6 +64,20 @@ export default function EventsPage() {
             ))}
           </div>
         </section>
+        )}
+
+        {surveyOpen && (
+          <section aria-labelledby="shelter-survey-heading" className="mb-16 rounded-2xl border border-purple-200 bg-purple-50 p-6 sm:p-8">
+            <h2 id="shelter-survey-heading" className="mb-3 text-2xl font-bold text-nextkey-purple">
+              Help shape our shelter workshops
+            </h2>
+            <p className="mb-5 max-w-2xl text-gray-800">
+              Currently living in a shelter? Take a short, optional survey about what would help you move toward permanent housing.
+            </p>
+            <Button asChild className="min-h-11 rounded-xl bg-nextkey-purple text-white hover:bg-purple-800">
+              <a href="/shelter-resident-survey">Take the shelter resident survey</a>
+            </Button>
+          </section>
         )}
 
         {/* Past Events */}
