@@ -1,15 +1,4 @@
-export function shelterSurveyUrl(value = process.env.SHELTER_SURVEY_URL): URL | null {
-  if (!value) return null
-  try {
-    const url = new URL(value)
-    if (
-      url.origin !== "https://docs.google.com" ||
-      url.username ||
-      url.password ||
-      !/^\/forms\/d\/e\/[A-Za-z0-9_-]+\/viewform\/?$/.test(url.pathname)
-    ) return null
-    return new URL(url.pathname, url.origin)
-  } catch {
-    return null
-  }
+export function shelterSurveyUrl(value = process.env.SHELTER_SURVEY_URL): string | null {
+  const match = value?.trim().match(/^https:\/\/docs\.google\.com\/forms\/d\/e\/([A-Za-z0-9_-]+)\/viewform\/?(?:[?#].*)?$/)
+  return match ? `https://docs.google.com/forms/d/e/${match[1]}/viewform` : null
 }
