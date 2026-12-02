@@ -14,8 +14,7 @@ export default function ShelterSurveyPage() {
   const form = shelterSurveyUrl()
   if (!form) notFound()
 
-  const embed = new URL(form)
-  embed.searchParams.set("embedded", "true")
+  const embed = `${form}?embedded=true`
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
@@ -27,12 +26,12 @@ export default function ShelterSurveyPage() {
         <p>We’re planning free workshops for people currently living in shelters. Tell us what would help you take your next step toward permanent housing.</p>
         <p>The survey takes about three minutes. It’s optional and is not a housing application or a request for services. Please don’t share your name, contact information, case number, or housing documents.</p>
       </div>
-      <a className="my-5 inline-flex min-h-11 items-center rounded-xl bg-nextkey-purple px-5 py-3 font-semibold text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-900" href={form.href}>
+      <a className="my-5 inline-flex min-h-11 items-center rounded-xl bg-nextkey-purple px-5 py-3 font-semibold text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple-900" href={form}>
         Open the survey directly
       </a>
       <iframe
         title="Shelter Resident Needs Assessment survey"
-        src={embed.href}
+        src={embed}
         className="block h-[70vh] min-h-[540px] w-full rounded-lg border border-gray-200"
         referrerPolicy="no-referrer"
       />
