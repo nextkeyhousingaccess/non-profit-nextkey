@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Calendar, Clock } from "lucide-react"
@@ -20,6 +21,19 @@ export default function EventsPage() {
             {eventsPage.intro}
           </p>
         </div>
+
+        <figure className="mx-auto mb-8 max-w-4xl">
+          <Image
+            src="/images/community-workshop-illustration.webp"
+            alt="Illustration of a community workshop with adults using laptops and notebooks"
+            width={1440}
+            height={810}
+            sizes="(max-width: 896px) 100vw, 896px"
+            className="h-auto w-full rounded-2xl"
+            unoptimized
+          />
+          <figcaption className="mt-2 text-center text-sm text-gray-600">Illustrative image, not a photo of a NextKey event.</figcaption>
+        </figure>
 
         <section aria-labelledby="workshop-options" className="mb-12">
           <h2 id="workshop-options" className="mb-3 text-3xl font-bold text-nextkey-purple">Community Workshops</h2>
