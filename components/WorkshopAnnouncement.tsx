@@ -45,7 +45,7 @@ export function WorkshopAnnouncement() {
             <li>Get practical guidance and resources.</li>
             <li>Ask questions and get expert information.</li>
           </ul>
-          <p className="mb-4 font-semibold text-nextkey-purple">Registration for this event is closed. Continue learning in the public Family and Landlord pilot.</p>
+          <p className="mb-4 font-semibold text-nextkey-purple">Registration for this event is closed. Continue learning in the online workshop for families and landlords.</p>
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button size="lg" className="rounded-xl bg-nextkey-purple text-white hover:bg-purple-800" asChild>
               <a href={publicPilotUrl}>Open the Public Workshop</a>
@@ -55,7 +55,7 @@ export function WorkshopAnnouncement() {
             </Button>
           </div>
           <p className="mt-4 text-sm leading-relaxed text-gray-600">
-            The public pilot is available without signing in. Educational materials are not a housing application or a guarantee of housing assistance.
+            You can open the online workshop without signing in. Educational materials are not a housing application or a guarantee of housing assistance.
           </p>
         </div>
         <a href={flyerUrl} target="_blank" rel="noopener noreferrer" className="mx-auto block w-full max-w-lg rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-nextkey-purple">
