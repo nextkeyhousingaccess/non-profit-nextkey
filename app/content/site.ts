@@ -157,6 +157,12 @@ export const eventsPage = {
   ],
   past: [
     {
+      title: "Senior Benefits and Housing Workshop",
+      date: "May 19, 2026 | Grace Moravian Church, Queens, NY",
+      blurb:
+        "At Grace Moravian Church’s Senior Resource Luncheon, Next Key Housing Access Foundation led a workshop for older adults on Social Security, Medicaid, and NYC housing assistance, including programs through the Human Resources Administration (HRA)."
+    },
+    {
       title: "Buy • Build • Bond: Black Business & Community Wealth Expo",
       date: "June 21, 2025 | Resorts World, Jamaica, NY",
       blurb:
