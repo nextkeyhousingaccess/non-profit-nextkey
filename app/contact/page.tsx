@@ -135,8 +135,7 @@ export default function ContactPage() {
         </div>
 
         <div className="mt-12 text-sm text-gray-600">
-          <p>For organizational consulting inquiries, contact the separate business NextKey Global Solutions LLC at <a className="text-nextkey-purple underline" href="mailto:partnership@nextkeyglobal.com">partnership@nextkeyglobal.com</a>.</p>
-          <p className="mt-2">The Foundation provides housing education and resources; it does not offer real estate brokerage services.</p>
+          <p>The Foundation provides housing education and resources; it does not offer real estate brokerage services.</p>
         </div>
       </div>
     </div>
