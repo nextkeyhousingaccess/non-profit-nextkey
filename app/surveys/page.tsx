@@ -51,7 +51,7 @@ export default function SurveysPage() {
         </Card>
       </div>
       <p className="mt-8 max-w-3xl text-sm text-gray-700">
-        These surveys do not ask for names or email addresses. Please leave out addresses, case numbers, and other personal details. This is not a housing application.
+        These surveys do not ask for names or email addresses. Please leave out addresses, case numbers, and other personal details. This is not a housing application. Read our <a href="/privacy" className="font-semibold text-nextkey-purple underline">website privacy notice</a>.
       </p>
     </main>
   )
