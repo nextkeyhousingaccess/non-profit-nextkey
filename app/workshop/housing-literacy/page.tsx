@@ -16,14 +16,14 @@ export default function HousingLiteracyWorkshopPage() {
         <p className="mb-5 text-gray-800">Housing paperwork can leave you wondering what to do next. Hear why founder Brittany Walford built NextKey, then try one quick activity. No sign-in needed.</p>
         <video
           aria-labelledby="welcome-heading"
-          className="aspect-video w-full rounded-xl bg-gray-950"
+          className="mx-auto block aspect-[384/682] w-full max-w-[19rem] rounded-xl bg-gray-950"
           controls
           playsInline
           preload="metadata"
-          poster="/videos/nextkey-welcome-poster.webp"
+          poster="/videos/nextkey-founder-poster.webp"
         >
-          <source src="/videos/nextkey-welcome-branded.mp4" type="video/mp4" />
-          <a href="/videos/nextkey-welcome-branded.mp4">Open the welcome video</a>
+          <source src="/videos/nextkey-founder-welcome.mp4" type="video/mp4" />
+          <a href="/videos/nextkey-founder-welcome.mp4">Open the welcome video</a>
         </video>
         <details className="mt-4 rounded-lg bg-gray-50 p-4">
           <summary className="cursor-pointer font-semibold text-nextkey-purple">Read the welcome video transcript</summary>
