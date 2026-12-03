@@ -1,99 +1,49 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
+import type { Metadata } from "next"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import { shelterSurveyUrl } from "@/lib/shelter-survey"
+
+export const dynamic = "force-dynamic"
+
+export const metadata: Metadata = {
+  title: "Community Needs Surveys | Next Key Housing Access Foundation",
+  description: "Help shape future housing workshops and guides. Choose the survey for NYC shelter residents or NYC landlords and property managers.",
+}
 
 export default function SurveysPage() {
+  const shelterSurveyOpen = Boolean(shelterSurveyUrl())
+
   return (
-    <div className="min-h-screen py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold text-nextkey-purple mb-6">
-            Help Us Expand Housing Access Together
-          </h1>
-          <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
-            Your insights are crucial to our mission. We're conducting targeted surveys to better understand the housing challenges faced by different community members. By sharing your experiences, you're helping us design more effective programs and advocate for meaningful change in housing access.
-          </p>
-        </div>
-
-        {/* Survey Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {/* Tenants & Renters Card */}
-          <Card className="text-center hover:shadow-lg transition-shadow duration-300">
-            <CardHeader>
-              <div className="text-6xl mb-4">✍</div>
-              <CardTitle className="text-2xl text-nextkey-purple">Tenants & Renters</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-gray-700 mb-6">
-                Share your experiences navigating the rental market, dealing with landlords, and accessing housing resources. Your voice helps us understand the real challenges renters face.
-              </p>
-              <Button 
-                className="w-full bg-nextkey-purple hover:bg-purple-800 text-white rounded-xl"
-                asChild
-              >
-                <a href="/surveys/tenant">
-                  Take Tenant Survey
-                </a>
+    <main className="mx-auto min-h-screen max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
+      <h1 className="mb-4 text-3xl font-bold text-nextkey-purple sm:text-4xl">Community Needs Surveys</h1>
+      <p className="mb-8 max-w-3xl text-lg text-gray-700">
+        Tell us what would help. Each optional survey takes about three minutes and helps Next Key plan future housing workshops and guides. Choose the survey that fits your situation.
+      </p>
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        {shelterSurveyOpen && (
+          <Card>
+            <CardContent className="flex h-full flex-col items-start gap-3 p-5 sm:p-6">
+              <h2 className="text-xl font-semibold text-nextkey-purple">For NYC Shelter Residents</h2>
+              <p className="text-gray-700">Currently living in a NYC shelter? Tell us what would help you find or move into permanent housing.</p>
+              <Button asChild className="mt-auto min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
+                <a href="/shelter-resident-survey">Take the shelter resident survey</a>
               </Button>
             </CardContent>
           </Card>
-
-          {/* Landlords & Property Owners Card */}
-          <Card className="text-center hover:shadow-lg transition-shadow duration-300">
-            <CardHeader>
-              <div className="text-6xl mb-4">🏠</div>
-              <CardTitle className="text-2xl text-nextkey-purple">Landlords & Property Owners</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-gray-700 mb-6">
-                Help us understand the landlord perspective on housing vouchers, tenant relationships, and what support you need to provide quality, affordable housing.
-              </p>
-              <Button 
-                className="w-full bg-nextkey-purple hover:bg-purple-800 text-white rounded-xl"
-                asChild
-              >
-                <a href="/surveys/landlord">
-                  Take Landlord Survey
-                </a>
-              </Button>
-            </CardContent>
-          </Card>
-
-          {/* Case Managers & Housing Specialists Card */}
-          <Card className="text-center hover:shadow-lg transition-shadow duration-300">
-            <CardHeader>
-              <div className="text-6xl mb-4">🗂</div>
-              <CardTitle className="text-2xl text-nextkey-purple">Case Managers & Housing Specialists</CardTitle>
-            </CardHeader>
-            <CardContent>
-              <p className="text-gray-700 mb-6">
-                Share your professional insights on housing barriers, effective interventions, and how we can better support the families you serve in finding stable housing.
-              </p>
-              <Button 
-                className="w-full bg-nextkey-purple hover:bg-purple-800 text-white rounded-xl"
-                asChild
-              >
-                <a href="/surveys/case-manager">
-                  Take Case Manager Survey
-                </a>
-              </Button>
-            </CardContent>
-          </Card>
-        </div>
-
-        {/* Additional Information */}
-        <div className="mt-16 text-center">
-          <div className="bg-gray-50 rounded-lg p-8 max-w-4xl mx-auto">
-            <h2 className="text-2xl font-bold text-nextkey-purple mb-4">Why Your Input Matters</h2>
-            <p className="text-gray-700 mb-4">
-              These surveys are part of our commitment to community-driven solutions. Your responses will directly inform our program development, advocacy efforts, and resource allocation.
-            </p>
-            <p className="text-sm text-gray-600">
-              All responses are confidential and will be used solely for program improvement and advocacy purposes.
-            </p>
-          </div>
-        </div>
+        )}
+        <Card>
+          <CardContent className="flex h-full flex-col items-start gap-3 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold text-nextkey-purple">For NYC Landlords &amp; Property Managers</h2>
+            <p className="text-gray-700">Own or manage rental housing in NYC? Tell us what would make the housing voucher process clearer.</p>
+            <Button asChild className="mt-auto min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLScThjmO9YhqidBc0F4cHoqiOoiSOTETIPernEL6qvqILcAyVw/viewform?usp=header">Take the landlord survey</a>
+            </Button>
+          </CardContent>
+        </Card>
       </div>
-    </div>
-  );
+      <p className="mt-8 max-w-3xl text-sm text-gray-700">
+        These surveys do not ask for names or email addresses. Please leave out addresses, case numbers, and other personal details. This is not a housing application.
+      </p>
+    </main>
+  )
 }
