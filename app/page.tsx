@@ -47,7 +47,10 @@ export default function HomePage() {
                   </a>
                 </Button>
               </div>
-              <a href="#community-surveys" className="mt-4 inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">Take a community needs survey</a>
+              <div className="mt-4 flex flex-wrap gap-x-5">
+                <a href="#community-surveys" className="inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">Take a community needs survey</a>
+                <a href="/programs#academy-launch" className="inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">Help Launch NextKey Academy</a>
+              </div>
             </div>
             <div className="flex justify-center">
               <Image
@@ -225,7 +228,7 @@ export default function HomePage() {
                   NextKey Academy
                 </h3>
                 <p className="text-gray-700 mb-4">
-                  Explore our developing housing lessons, real-life scenarios, and practical resources. Digital workshop tools are in development and testing.
+                  Explore free, self-paced housing lessons and practical resources in the public preview. The full learning platform is still in development.
                 </p>
                 <Button asChild className="w-full bg-nextkey-purple hover:bg-purple-800 text-white rounded-lg">
                   <a
@@ -233,7 +236,7 @@ export default function HomePage() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Open NextKey Academy
+                    Open the Free Preview
                   </a>
                 </Button>
               </CardContent>
