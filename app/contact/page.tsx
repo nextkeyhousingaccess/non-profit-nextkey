@@ -94,6 +94,14 @@ export default function ContactPage() {
                 <Button asChild className="bg-nextkey-purple hover:bg-purple-800 rounded-xl"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdIBofYigT9RyeWjW9OlbtW8BfZnBwlKAXdFAE96H-J52AlGA/viewform" target="_blank" rel="noopener noreferrer">Workshop Interest Form</a></Button>
                 <p className="text-sm text-gray-600 mt-2">Prefer email? <a className="underline" href="mailto:info@nextkeyhousingaccess.org?subject=Housing%20education%20and%20workshop%20inquiry">Contact info@nextkeyhousingaccess.org</a>. Please do not include identity documents or voucher paperwork.</p>
               </div>
+              <section id="academy-funding" aria-labelledby="academy-funding-heading" className="scroll-mt-28 rounded-xl border border-purple-200 bg-nextkey-light-purple p-5">
+                <h2 id="academy-funding-heading" className="mb-2 text-xl font-semibold text-nextkey-purple">Fund the NextKey Academy Launch</h2>
+                <p className="mb-3 text-gray-700">We’re seeking funding and technical partners to finish and test the Academy and keep it free for families. The public preview is available now. Learner sign-up and saved progress are planned for the full release.</p>
+                <p className="mb-3 text-sm text-gray-700">Tell us your organization and what kind of support you’re interested in. Please do not send participant names, identity documents, or case details. This is an inquiry, not a payment or commitment.</p>
+                <Button asChild className="min-h-11 h-auto whitespace-normal rounded-xl bg-nextkey-purple text-white hover:bg-purple-800">
+                  <a href="mailto:info@nextkeyhousingaccess.org?subject=NextKey%20Academy%20Launch%20Funding">Email Us About Launch Funding</a>
+                </Button>
+              </section>
               <section id="host-or-sponsor" aria-labelledby="host-or-sponsor-heading" className="scroll-mt-28 rounded-xl bg-nextkey-light-purple p-5 space-y-5">
                 <h2 id="host-or-sponsor-heading" className="font-semibold text-nextkey-purple">Bring Housing Education to Your Community</h2>
                 <div>
