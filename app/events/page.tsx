@@ -54,7 +54,7 @@ export default function EventsPage() {
               </Card>
             ))}
           </div>
-          <p className="mt-5 text-gray-700">Prefer to learn at your own pace? <a className="font-semibold text-nextkey-purple underline" href="https://www.nextkeyacademy.org/?view=public-pilot">Explore NextKey Academy</a>.</p>
+          <p className="mt-5 text-gray-700">Prefer to learn at your own pace? <a className="font-semibold text-nextkey-purple underline" href="/workshop/housing-literacy">Try the free workshop preview</a>.</p>
         </section>
 
         <div className="mb-16 overflow-hidden rounded-2xl">

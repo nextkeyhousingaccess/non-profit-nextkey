@@ -238,13 +238,11 @@ export default function HomePage() {
                   NextKey Academy
                 </h3>
                 <p className="text-gray-700 mb-4">
-                  Explore free, self-paced housing lessons and practical resources in the public preview. The full learning platform is still in development.
+                  Try a free sample activity from our self-paced housing workshop. The full learning platform is still in development.
                 </p>
                 <Button asChild className="w-full bg-nextkey-purple hover:bg-purple-800 text-white rounded-lg">
                   <a
-                    href="https://www.nextkeyacademy.org/?view=public-pilot"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="/workshop/housing-literacy"
                   >
                     Open the Free Preview
                   </a>
@@ -284,7 +282,7 @@ export default function HomePage() {
                 Understanding Housing Vouchers 101
               </h2>
               <p className="text-lg text-gray-700 mb-6">
-                Start with our free video “How Voucher Portions Work.” Continue learning in NextKey Academy, then bring your questions to a school or community workshop.
+                Start with our free video “How Voucher Portions Work.” Try a sample from NextKey Academy, then bring your questions to a school or community workshop.
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
                 <Button asChild className="bg-nextkey-purple hover:bg-purple-800 text-white rounded-lg">

@@ -1,112 +1,34 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { CheckCircle, BookOpen, Clock, Award, Users } from "lucide-react";
-import { workshop } from "@/app/content/site";
+import { Button } from "@/components/ui/button"
 
 export default function HousingLiteracyWorkshopPage() {
   return (
-    <div className="min-h-screen py-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl font-bold text-nextkey-purple mb-6">{workshop.title}</h1>
-          <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
-            {workshop.intro}
-          </p>
+    <main className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16">
+      <header className="mb-9 rounded-2xl bg-nextkey-light-purple p-6 sm:p-9">
+        <p className="mb-2 text-sm font-bold uppercase tracking-wider text-nextkey-purple">NextKey Academy · Free public preview</p>
+        <h1 className="mb-4 text-3xl font-bold text-nextkey-purple sm:text-5xl">Housing Next Steps</h1>
+        <p className="max-w-2xl text-lg leading-relaxed text-gray-800">
+          A self-paced housing workshop from Next Key Housing Access Foundation. Families learn to find trusted NYC housing resources,
+          organize their paperwork, and ask clearer questions when they’re waiting for an update.
+        </p>
+      </header>
+      <section aria-labelledby="sample-heading" className="mb-10 rounded-2xl border border-purple-200 p-6 sm:p-8">
+        <h2 id="sample-heading" className="mb-3 text-2xl font-bold text-nextkey-purple">Try one sample activity</h2>
+        <p className="mb-4 text-gray-800">Imagine you submitted paperwork but haven’t heard back. Here’s one way to follow up:</p>
+        <blockquote className="mb-4 border-l-4 border-nextkey-purple pl-4 text-lg font-semibold text-gray-800">
+          “Can you confirm you received my paperwork, tell me if anything is missing, and let me know when to check back?”
+        </blockquote>
+        <p className="text-sm leading-relaxed text-gray-600">
+          No sign-in is needed for this sample. It is not a housing application. Do not submit personal documents or case details here.
+        </p>
+      </section>
+      <section aria-labelledby="partner-heading" className="rounded-2xl bg-gray-50 p-6 sm:p-8">
+        <h2 id="partner-heading" className="mb-3 text-2xl font-bold text-nextkey-purple">Bring the workshop to your community</h2>
+        <p className="mb-5 text-gray-800">Schools, shelters, and community organizations can ask about a hosted session. A host or sponsor covers any delivery fee; families attend at no cost. This page is an introduction, not the full curriculum.</p>
+        <div className="flex flex-wrap items-center gap-4">
+          <Button asChild className="min-h-11 bg-nextkey-purple text-white hover:bg-purple-800"><a href="/contact#host-or-sponsor">Host or Sponsor a Workshop</a></Button>
+          <a href="/programs#academy-launch" className="inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">Help Launch the Free Academy</a>
         </div>
-
-        {/* How It Works Section */}
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold text-nextkey-purple text-center mb-8">How We Are Developing It</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {workshop.howItWorks.map((step, index) => (
-              <Card key={index} className="text-center">
-                <CardHeader>
-                  <div className="flex justify-center mb-4">
-                    {index === 0 && <BookOpen className="h-12 w-12 text-nextkey-purple" />}
-                    {index === 1 && <Users className="h-12 w-12 text-nextkey-purple" />}
-                    {index === 2 && <Clock className="h-12 w-12 text-nextkey-purple" />}
-                    {index === 3 && <Award className="h-12 w-12 text-nextkey-purple" />}
-                  </div>
-                  <CardTitle className="text-lg text-nextkey-purple">
-                    {step.split(' – ')[0]}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-gray-700 text-sm">
-                    {step.split(' – ')[1]}
-                  </p>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </section>
-
-        {/* Workshop Sections */}
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold text-nextkey-purple text-center mb-8">Planned Workshop Sections</h2>
-          <div className="max-w-4xl mx-auto">
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-xl text-nextkey-purple text-center">
-                  Housing Literacy Curriculum in Development
-                </CardTitle>
-                <p className="text-gray-600 text-center">
-                  Ten planned sections to help learners understand housing processes and prepare for next steps
-                </p>
-              </CardHeader>
-              <CardContent>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  {workshop.sections.map((section, index) => (
-                    <div key={index} className="flex items-start space-x-3 p-3 bg-gray-50 rounded-lg">
-                      <div className="flex-shrink-0">
-                        <div className="w-8 h-8 bg-nextkey-purple text-white rounded-full flex items-center justify-center text-sm font-bold">
-                          {index + 1}
-                        </div>
-                      </div>
-                      <div className="flex-1">
-                        <h3 className="font-semibold text-gray-900">{section}</h3>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        </section>
-
-        {/* Primary CTA */}
-        <div className="text-center mb-16">
-          <Card className="max-w-2xl mx-auto bg-gradient-to-r from-nextkey-purple to-purple-800 text-white">
-            <CardHeader>
-              <CardTitle className="text-2xl mb-4">Interested in a Workshop?</CardTitle>
-              <p className="text-purple-100">
-                Contact us about current community workshops, partnership inquiries, and digital workshop pilot opportunities.
-              </p>
-            </CardHeader>
-            <CardContent>
-              <Button 
-                size="lg" 
-                className="bg-nextkey-gold text-nextkey-purple hover:bg-yellow-500 text-xl px-12 py-6 rounded-xl font-bold"
-                asChild
-              >
-                <a href={workshop.cta.href}>
-                  {workshop.cta.label}
-                </a>
-              </Button>
-            </CardContent>
-          </Card>
-        </div>
-
-        {/* Implementation Options */}
-        <div className="bg-gray-50 rounded-lg p-8 text-center">
-          <h2 className="text-2xl font-bold text-nextkey-purple mb-4">Development Status</h2>
-          <p className="text-gray-700 max-w-3xl mx-auto">
-            {workshop.implementationNotes}
-          </p>
-        </div>
-      </div>
-    </div>
-  );
+      </section>
+    </main>
+  )
 }
-

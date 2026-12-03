@@ -7,7 +7,7 @@ export default function ProgramsPage() {
   const priorityIcons = [BookOpen, Users, TrendingUp]
   const serviceLinks = [
     { href: "https://www.youtube.com/watch?v=dt-yueN2-_k", label: "Watch the Introductory Video", external: true },
-    { href: "https://www.nextkeyacademy.org/?view=public-pilot", label: "Open the Free Academy Preview", external: true },
+    { href: "/workshop/housing-literacy", label: "Try the Free Workshop Preview", external: false },
     { href: "/contact#host-or-sponsor", label: "Host or Sponsor a Workshop", external: false },
   ]
 
@@ -66,7 +66,7 @@ export default function ProgramsPage() {
           <div className="mb-6 grid gap-4 md:grid-cols-3">
             <div className="rounded-xl bg-white p-5">
               <h3 className="mb-2 font-semibold text-nextkey-purple">What’s ready now</h3>
-              <p className="text-gray-700">The curriculum and a free public preview are available. Families can explore lessons on rental assistance, organizing documents, and figuring out what to do next.</p>
+              <p className="text-gray-700">A free sample activity is available now. Full course access is not offered through this preview.</p>
             </div>
             <div className="rounded-xl bg-white p-5">
               <h3 className="mb-2 font-semibold text-nextkey-purple">What funding would support</h3>

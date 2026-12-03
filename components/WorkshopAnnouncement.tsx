@@ -2,8 +2,8 @@ import Image from "next/image";
 import { Calendar, Clock, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const publicPilotUrl =
-  "https://www.nextkeyacademy.org/?view=public-pilot";
+const workshopPreviewUrl =
+  "/workshop/housing-literacy";
 const flyerUrl = "/images/housing-education-workshop-november-18-2026.jpeg";
 
 export function WorkshopAnnouncement() {
@@ -45,17 +45,17 @@ export function WorkshopAnnouncement() {
             <li>Get practical guidance and resources.</li>
             <li>Ask questions and get expert information.</li>
           </ul>
-          <p className="mb-4 font-semibold text-nextkey-purple">Registration for this event is closed. Continue learning in the online workshop for families and landlords.</p>
+          <p className="mb-4 font-semibold text-nextkey-purple">Registration for this event is closed. You can still try a free sample activity.</p>
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button size="lg" className="rounded-xl bg-nextkey-purple text-white hover:bg-purple-800" asChild>
-              <a href={publicPilotUrl}>Open the Public Workshop</a>
+              <a href={workshopPreviewUrl}>Try the Free Workshop Preview</a>
             </Button>
             <Button size="lg" variant="outline" className="rounded-xl border-nextkey-purple bg-white text-nextkey-purple" asChild>
               <a href={flyerUrl} target="_blank" rel="noopener noreferrer">View Archived Flyer<span className="sr-only"> (opens in a new tab)</span></a>
             </Button>
           </div>
           <p className="mt-4 text-sm leading-relaxed text-gray-600">
-            You can open the online workshop without signing in. Educational materials are not a housing application or a guarantee of housing assistance.
+            No sign-in is needed for the sample. Educational materials are not a housing application or a guarantee of housing assistance.
           </p>
         </div>
         <a href={flyerUrl} target="_blank" rel="noopener noreferrer" className="mx-auto block w-full max-w-lg rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-nextkey-purple">
