@@ -94,13 +94,23 @@ export default function ContactPage() {
                 <Button asChild className="bg-nextkey-purple hover:bg-purple-800 rounded-xl"><a href="https://docs.google.com/forms/d/e/1FAIpQLSdIBofYigT9RyeWjW9OlbtW8BfZnBwlKAXdFAE96H-J52AlGA/viewform" target="_blank" rel="noopener noreferrer">Workshop Interest Form</a></Button>
                 <p className="text-sm text-gray-600 mt-2">Prefer email? <a className="underline" href="mailto:info@nextkeyhousingaccess.org?subject=Housing%20education%20and%20workshop%20inquiry">Contact info@nextkeyhousingaccess.org</a>. Please do not include identity documents or voucher paperwork.</p>
               </div>
-              <section id="host-or-sponsor" aria-labelledby="host-or-sponsor-heading" className="scroll-mt-28 rounded-xl bg-nextkey-light-purple p-5">
-                <h2 id="host-or-sponsor-heading" className="font-semibold text-nextkey-purple mb-2">Host or Sponsor a Workshop</h2>
-                <p className="text-gray-700 mb-3">Shelters, schools, and community organizations can ask about hosting a housing education workshop. A host or sponsor can cover delivery so participants can attend at no cost. We confirm the workshop scope, availability, and cost with each partner.</p>
-                <p className="text-sm text-gray-700 mb-3">Tell us your organization, who the workshop would serve, and whether you’re interested in hosting, sponsoring, or both. Please do not include participant names or case details.</p>
-                <Button asChild className="min-h-11 h-auto whitespace-normal rounded-xl bg-nextkey-purple text-white hover:bg-purple-800">
-                  <a href="mailto:info@nextkeyhousingaccess.org?subject=Host%20or%20Sponsor%20a%20Next%20Key%20Workshop">Email Us About Hosting or Sponsoring</a>
-                </Button>
+              <section id="host-or-sponsor" aria-labelledby="host-or-sponsor-heading" className="scroll-mt-28 rounded-xl bg-nextkey-light-purple p-5 space-y-5">
+                <h2 id="host-or-sponsor-heading" className="font-semibold text-nextkey-purple">Bring Housing Education to Your Community</h2>
+                <div>
+                  <h3 className="font-semibold mb-2">Request a Workshop</h3>
+                  <p className="text-gray-700 mb-3">Our in-person, volunteer-led workshops are available by request, subject to scheduling and volunteer availability. Schools, shelters and community organizations may request customized housing education sessions. Program delivery fees may apply based on topics, location, attendance and program requirements. We confirm the scope and any fee before booking.</p>
+                  <p className="text-sm text-gray-700 mb-3">Include your organization, preferred topic, date, location and estimated attendance. Please do not include participant names or case details.</p>
+                  <Button asChild className="min-h-11 h-auto whitespace-normal rounded-xl bg-nextkey-purple text-white hover:bg-purple-800">
+                    <a href="mailto:info@nextkeyhousingaccess.org?subject=Request%20a%20NextKey%20Workshop">Request a Workshop</a>
+                  </Button>
+                </div>
+                <div>
+                  <h3 className="font-semibold mb-2">Sponsor a Workshop</h3>
+                  <p className="text-gray-700 mb-3">Help make community education accessible at no cost to participants. Sponsorship and grant funding may offset delivery costs. Proceeds support the Foundation’s charitable programs and services.</p>
+                  <Button asChild variant="outline" className="min-h-11 h-auto whitespace-normal rounded-xl border-nextkey-purple text-nextkey-purple">
+                    <a href="mailto:info@nextkeyhousingaccess.org?subject=Sponsor%20a%20NextKey%20Workshop">Sponsor a Workshop</a>
+                  </Button>
+                </div>
               </section>
               <div>
                 <h3 className="font-semibold mb-2">Nonprofit and community partners</h3>
