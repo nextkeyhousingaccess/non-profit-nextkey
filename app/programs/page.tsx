@@ -7,8 +7,8 @@ export default function ProgramsPage() {
   const priorityIcons = [BookOpen, Users, TrendingUp]
   const serviceLinks = [
     { href: "https://www.youtube.com/watch?v=dt-yueN2-_k", label: "Watch the Introductory Video", external: true },
-    { href: "https://housing-education-hub.vercel.app/", label: "Open NextKey Academy", external: true },
-    { href: "/contact", label: "Ask About a Workshop", external: false },
+    { href: "https://www.nextkeyacademy.org/?view=public-pilot", label: "Preview the Workshop", external: true },
+    { href: "/contact#host-or-sponsor", label: "Host or Sponsor a Workshop", external: false },
   ]
 
   return (

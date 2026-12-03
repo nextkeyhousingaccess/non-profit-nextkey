@@ -88,6 +88,7 @@ export default function HomePage() {
               </CardContent>
             </Card>
           </div>
+          <a href="/surveys" className="mt-5 inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">See all community needs surveys</a>
         </div>
       </section>
 
