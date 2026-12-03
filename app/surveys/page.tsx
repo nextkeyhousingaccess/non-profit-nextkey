@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic"
 
 export const metadata: Metadata = {
   title: "Community Needs Surveys | Next Key Housing Access Foundation",
-  description: "Help shape future housing workshops and guides. Choose the survey for NYC shelter residents or NYC landlords and property managers.",
+  description: "Help shape future housing workshops and guides. Choose the survey for NYC shelter residents, landlords and property managers, or shelter case managers.",
 }
 
 export default function SurveysPage() {
@@ -37,6 +37,15 @@ export default function SurveysPage() {
             <p className="text-gray-700">Own or manage rental housing in NYC? Tell us what would make the housing voucher process clearer.</p>
             <Button asChild className="mt-auto min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
               <a href="https://docs.google.com/forms/d/e/1FAIpQLScThjmO9YhqidBc0F4cHoqiOoiSOTETIPernEL6qvqILcAyVw/viewform?usp=header">Take the landlord survey</a>
+            </Button>
+          </CardContent>
+        </Card>
+        <Card>
+          <CardContent className="flex h-full flex-col items-start gap-3 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold text-nextkey-purple">For NYC Shelter Case Managers &amp; Housing Staff</h2>
+            <p className="text-gray-700">Help NYC shelter residents move into permanent housing? Tell us where the process gets stuck and what support would help.</p>
+            <Button asChild className="mt-auto min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSexj5uYWTtWHCLL2uWCn7vQa_OM_8PycAzSyTysHgm_93Y2QA/viewform?usp=publish-editor">Take the shelter case manager survey</a>
             </Button>
           </CardContent>
         </Card>
