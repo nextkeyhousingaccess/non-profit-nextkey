@@ -33,7 +33,6 @@ export default function EventsPage() {
             className="h-auto w-full rounded-2xl"
             unoptimized
           />
-          <figcaption className="mt-2 text-center text-sm text-gray-600">Illustrative image, not a photo of a NextKey event.</figcaption>
         </figure>
 
         <section aria-labelledby="workshop-options" className="mb-12">
