@@ -115,7 +115,7 @@ export const programsPage = {
     },
     {
       title: "School & Community Workshops",
-      text: "Contact us to discuss a housing education workshop or pilot. Availability and scope are confirmed with each partner.",
+      text: "Contact us to discuss a housing education workshop. Availability and scope are confirmed with each partner.",
       bullets: [
         "Housing literacy for youth, families and community members",
         "Voucher basics, housing rights and practical preparation",
@@ -191,12 +191,12 @@ export const workshop = {
   route: "/workshop/housing-literacy",
   title: "Housing Literacy Workshop in Development",
   intro:
-    "We are developing and testing a digital Housing Literacy Workshop for renters, voucher holders, landlords, young people, and community members. The planned lessons explain housing programs, tenant rights and responsibilities, document preparation, and communication. Contact us about current community workshops and pilot opportunities.",
+    "We are developing and testing a digital Housing Literacy Workshop for renters, voucher holders, landlords, young people, and community members. The planned lessons explain housing programs, tenant rights and responsibilities, document preparation, and communication. Contact us to ask about upcoming community workshops.",
   howItWorks: [
-    "Ask About Availability – Contact us to learn about current workshops and pilot opportunities.",
+    "Ask About Availability – Contact us to learn about upcoming workshops.",
     "Planned Curriculum – We are developing 10 sections with lessons and practical exercises.",
     "Digital Learning – Self-paced materials and tools are being developed and tested.",
-    "Participant Feedback – Pilot feedback will help us improve the materials before wider availability."
+    "Participant Feedback – Your feedback will help us improve the materials before they are more widely available."
   ],
   sections: [
     "Introduction to Housing Access",
