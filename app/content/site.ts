@@ -22,7 +22,7 @@ export const hero = {
   description:
     "NextKey Housing Access Foundation helps New Yorkers understand rental assistance, prepare housing documents, and know what to ask next. Start with practical guides and online lessons on vouchers and the housing process.",
   ctas: [
-    { label: "Start Learning", href: "https://www.nextkeyacademy.org/?view=public-pilot" },
+    { label: "Start Learning", href: "/workshop/housing-literacy" },
     { label: "Browse Housing Resources", href: "/resources" }
   ]
 };
@@ -93,7 +93,7 @@ export const footer = {
 export const programsPage = {
   heading: "Housing Education & Community Services",
   intro:
-    "Start with free housing-education videos, explore the developing lessons in NextKey Academy, or contact us about a school or community workshop. Our materials explain housing processes and help learners prepare questions, understand document requests, and identify next steps. Workshop availability and scope are confirmed with each partner.",
+    "Start with free housing-education videos, try a sample activity from NextKey Academy, or contact us about a school or community workshop. Our materials explain housing processes and help learners prepare questions, understand document requests, and identify next steps. Workshop availability and scope are confirmed with each partner.",
   priorities: [
     {
       title: "Free Housing Education Videos",
@@ -106,10 +106,10 @@ export const programsPage = {
     },
     {
       title: "NextKey Academy / Education Hub",
-      text: "Explore our developing collection of self-paced housing lessons and practical learning materials. Digital workshop tools are in development and testing.",
+      text: "Try one activity from our self-paced housing workshop. The full learning platform is still in development.",
       bullets: [
         "Housing rights and rental-assistance education",
-        "Real-life scenarios and supporting-document preparation materials",
+        "Practice organizing documents and finding reliable information",
         "Resources to help learners prepare questions and understand housing processes"
       ]
     },
@@ -173,34 +173,6 @@ export const eventsPage = {
     { label: "Join Our Mailing List", href: "/get-involved#newsletter" },
     { label: "Follow Us on Instagram", href: "https://www.instagram.com/nextkeyhousing/" }
   ]
-};
-
-export const workshop = {
-  route: "/workshop/housing-literacy",
-  title: "Housing Literacy Workshop in Development",
-  intro:
-    "We are developing and testing a digital Housing Literacy Workshop for renters, voucher holders, landlords, young people, and community members. The planned lessons explain housing programs, tenant rights and responsibilities, document preparation, and communication. Contact us to ask about upcoming community workshops.",
-  howItWorks: [
-    "Ask About Availability – Contact us to learn about upcoming workshops.",
-    "Planned Curriculum – We are developing 10 sections with lessons and practical exercises.",
-    "Digital Learning – Self-paced materials and tools are being developed and tested.",
-    "Participant Feedback – Your feedback will help us improve the materials before they are more widely available."
-  ],
-  sections: [
-    "Introduction to Housing Access",
-    "Understanding Voucher Programs",
-    "Tenant Rights & Responsibilities",
-    "Budgeting & Financial Literacy",
-    "Housing Navigation Basics",
-    "Landlord Responsibilities & Fair Housing Laws",
-    "Building Positive Tenant-Landlord Relationships",
-    "Conflict Resolution & Mediation",
-    "Youth & Community Housing Literacy",
-    "Pathways to Long-Term Stability"
-  ],
-  cta: { label: "Ask About a Workshop", href: "/contact" },
-  implementationNotes:
-    "Digital workshop materials are in development and testing. Contact the Foundation to confirm current availability, format, and participation details."
 };
 
 // Type definitions for better TypeScript support
