@@ -7,7 +7,7 @@ export default function ProgramsPage() {
   const priorityIcons = [BookOpen, Users, TrendingUp]
   const serviceLinks = [
     { href: "https://www.youtube.com/watch?v=dt-yueN2-_k", label: "Watch the Introductory Video", external: true },
-    { href: "https://www.nextkeyacademy.org/?view=public-pilot", label: "Preview the Workshop", external: true },
+    { href: "https://www.nextkeyacademy.org/?view=public-pilot", label: "Open the Free Academy Preview", external: true },
     { href: "/contact#host-or-sponsor", label: "Host or Sponsor a Workshop", external: false },
   ]
 
@@ -58,6 +58,32 @@ export default function ProgramsPage() {
             )
           })}
         </div>
+
+        <section id="academy-launch" aria-labelledby="academy-launch-heading" className="scroll-mt-28 mb-16 rounded-2xl border border-purple-200 bg-nextkey-light-purple p-6 sm:p-8">
+          <p className="mb-2 text-sm font-semibold text-nextkey-purple">Funding opportunity</p>
+          <h2 id="academy-launch-heading" className="mb-3 text-3xl font-bold text-nextkey-purple">Help Launch NextKey Academy</h2>
+          <p className="mb-6 max-w-3xl text-gray-700">NextKey Academy is a self-paced digital housing education program from NextKey Housing Access Foundation. The goal is to give New York City families free lessons they can use on a computer, at home or through a community partner, without needing an onsite instructor from NextKey.</p>
+          <div className="mb-6 grid gap-4 md:grid-cols-3">
+            <div className="rounded-xl bg-white p-5">
+              <h3 className="mb-2 font-semibold text-nextkey-purple">What’s ready now</h3>
+              <p className="text-gray-700">The curriculum and a free public preview are available. Families can explore lessons on rental assistance, organizing documents, and figuring out what to do next.</p>
+            </div>
+            <div className="rounded-xl bg-white p-5">
+              <h3 className="mb-2 font-semibold text-nextkey-purple">What funding would support</h3>
+              <p className="text-gray-700">Finish and test free account sign-up and saved progress, review privacy and security, and budget for hosting and updates so families can keep using the Academy at no cost.</p>
+            </div>
+            <div className="rounded-xl bg-white p-5">
+              <h3 className="mb-2 font-semibold text-nextkey-purple">How we’ll measure progress</h3>
+              <p className="text-gray-700">Start with one community partner once the platform is ready. The goal is to report totals for households that start and finish without sharing names or housing case details.</p>
+            </div>
+          </div>
+          <div className="flex flex-wrap items-center gap-4">
+            <Button asChild className="min-h-11 h-auto whitespace-normal bg-nextkey-purple text-white hover:bg-purple-800">
+              <a href="/contact#academy-funding">Discuss Funding the Launch</a>
+            </Button>
+            <a href="/events" className="inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">See Past Community Workshops</a>
+          </div>
+        </section>
 
         <section aria-labelledby="resource-guidance" className="mb-16 bg-gray-50 rounded-lg p-6 sm:p-8">
           <h2 id="resource-guidance" className="text-2xl font-bold text-nextkey-purple mb-4">Housing Resources & Practical Preparation</h2>
