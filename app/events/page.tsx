@@ -80,6 +80,18 @@ export default function EventsPage() {
           </section>
         )}
 
+        <section id="landlord-survey" aria-labelledby="landlord-survey-heading" className="mb-16 scroll-mt-28 rounded-2xl border border-purple-200 bg-purple-50 p-6 sm:p-8">
+          <h2 id="landlord-survey-heading" className="mb-3 text-2xl font-bold text-nextkey-purple">
+            NYC Landlord &amp; Property Manager Survey
+          </h2>
+          <p className="mb-5 max-w-2xl text-gray-800">
+            Own or manage rental housing in NYC? Tell us what would make the housing voucher process clearer. This optional survey takes about three minutes and does not ask for names or emails.
+          </p>
+          <Button asChild className="min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScThjmO9YhqidBc0F4cHoqiOoiSOTETIPernEL6qvqILcAyVw/viewform?usp=header">Take the landlord survey</a>
+          </Button>
+        </section>
+
         {/* Past Events */}
         <section className="mb-16">
           <h2 className="text-3xl font-bold text-nextkey-purple mb-8">Past Events</h2>
