@@ -58,7 +58,7 @@ export const currentFocus = {
 export const faq = [
   {
     q: "Who do you serve?",
-    a: "Our education and resources are open to everyone, including voucher holders, people with limited incomes, families, and young people preparing to navigate housing. Requirements for rental-assistance programs are set by the agencies that administer them."
+    a: "We help New Yorkers navigate housing, including tenants, people looking for housing or living in shelters, voucher holders, families with limited incomes, and young people preparing to rent. We also offer education and resources for landlords and property managers navigating the rental process and housing vouchers. The agencies that run rental assistance programs set their eligibility requirements."
   },
   {
     q: "Do you have programs right now?",
