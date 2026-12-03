@@ -161,24 +161,6 @@ export const eventsPage = {
       date: "June 21, 2025 | Resorts World, Jamaica, NY",
       blurb:
         "A full day of networking, education, and community building focused on Black business development and wealth creation."
-    },
-    {
-      title: "Community Resource Fair (Highlight)",
-      date: "March 18, 2024",
-      blurb:
-        "Connected over 200 families with housing resources and support services."
-    },
-    {
-      title: "Landlord Partnership Summit (Highlight)",
-      date: "February 10, 2024",
-      blurb:
-        "Brought together property owners and advocates to discuss housing solutions."
-    },
-    {
-      title: "Youth Leadership Workshop (Highlight)",
-      date: "January 20, 2024",
-      blurb:
-        "Empowered young people with leadership skills and housing literacy basics."
     }
   ],
   stayConnectedCtas: [
