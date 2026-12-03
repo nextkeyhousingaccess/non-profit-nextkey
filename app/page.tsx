@@ -47,6 +47,7 @@ export default function HomePage() {
                   </a>
                 </Button>
               </div>
+              <a href="#community-surveys" className="mt-4 inline-flex min-h-11 items-center font-semibold text-nextkey-purple underline underline-offset-4">Take a community needs survey</a>
             </div>
             <div className="flex justify-center">
               <Image
@@ -57,6 +58,35 @@ export default function HomePage() {
                 className="max-w-full h-auto rounded-xl shadow-md"
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="community-surveys" aria-labelledby="community-surveys-heading" className="scroll-mt-28 bg-nextkey-light-purple py-12">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <h2 id="community-surveys-heading" className="mb-3 text-3xl font-bold text-nextkey-purple">Community Needs Surveys</h2>
+          <p className="mb-6 max-w-3xl text-gray-700">
+            Tell us what would help. Each optional survey takes about three minutes and helps Next Key plan future housing workshops and guides.
+          </p>
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <Card>
+              <CardContent className="flex h-full flex-col items-start gap-3 p-5">
+                <h3 className="text-xl font-semibold text-nextkey-purple">For NYC Shelter Residents</h3>
+                <p className="text-gray-700">Tell us what would help you find or move into permanent housing.</p>
+                <Button asChild className="mt-auto min-h-11 whitespace-normal bg-nextkey-purple text-center text-white hover:bg-purple-800">
+                  <a href="/shelter-resident-survey">Take the shelter resident survey</a>
+                </Button>
+              </CardContent>
+            </Card>
+            <Card>
+              <CardContent className="flex h-full flex-col items-start gap-3 p-5">
+                <h3 className="text-xl font-semibold text-nextkey-purple">For NYC Landlords &amp; Property Managers</h3>
+                <p className="text-gray-700">Tell us what would make the housing voucher process clearer.</p>
+                <Button asChild className="mt-auto min-h-11 whitespace-normal bg-nextkey-purple text-center text-white hover:bg-purple-800">
+                  <a href="https://docs.google.com/forms/d/e/1FAIpQLScThjmO9YhqidBc0F4cHoqiOoiSOTETIPernEL6qvqILcAyVw/viewform?usp=header">Take the landlord survey</a>
+                </Button>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
