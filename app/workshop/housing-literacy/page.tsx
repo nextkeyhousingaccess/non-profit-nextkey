@@ -20,9 +20,10 @@ export default function HousingLiteracyWorkshopPage() {
           controls
           playsInline
           preload="metadata"
+          poster="/videos/nextkey-welcome-poster.webp"
         >
-          <source src="/videos/nextkey-academy-welcome.mp4" type="video/mp4" />
-          <a href="/videos/nextkey-academy-welcome.mp4">Open the welcome video</a>
+          <source src="/videos/nextkey-welcome-branded.mp4" type="video/mp4" />
+          <a href="/videos/nextkey-welcome-branded.mp4">Open the welcome video</a>
         </video>
         <details className="mt-4 rounded-lg bg-gray-50 p-4">
           <summary className="cursor-pointer font-semibold text-nextkey-purple">Read the welcome video transcript</summary>
