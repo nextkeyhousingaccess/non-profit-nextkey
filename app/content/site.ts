@@ -20,10 +20,10 @@ export const nav = {
 export const hero = {
   title: "Unlocking Access. Restoring Dignity.",
   description:
-    "NextKey Housing Access Foundation helps New Yorkers understand rental assistance and navigate the housing process. Through housing education and practical tools, we explain programs such as CityFHEPS and FHEPS, application requirements, documentation, and the steps involved in securing housing. Our work helps individuals and families ask informed questions, prepare for next steps, and communicate more effectively with housing professionals. We are developing and testing digital workshops to support this work. Our education and resources are open to everyone. We are a tax-exempt 501(c)(3) public charity.",
+    "NextKey Housing Access Foundation helps New Yorkers understand rental assistance, prepare housing documents, and know what to ask next. Start with practical guides and online lessons on vouchers and the housing process.",
   ctas: [
-    { label: "Join Our Newsletter", href: "/get-involved#newsletter" },
-    { label: "Support the Foundation", href: "/donate" }
+    { label: "Start Learning", href: "https://www.nextkeyacademy.org/?view=public-pilot" },
+    { label: "Browse Housing Resources", href: "/resources" }
   ]
 };
 
