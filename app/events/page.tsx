@@ -41,8 +41,8 @@ export default function EventsPage() {
           <div className="grid gap-4 md:grid-cols-3">
             {[
               { title: "Attend a Workshop", description: "Explore confirmed events below or share your interest in future sessions. Grant-funded and sponsored sessions may be offered at no cost.", href: "/contact", label: "Workshop Interest" },
-              { title: "Request a Workshop", description: "Bring housing education to your school, shelter or community organization. Delivery fees may apply.", href: "/contact#host-or-sponsor", label: "Request a Workshop" },
-              { title: "Sponsor a Workshop", description: "Help cover program delivery costs and expand access to community education.", href: "/contact#host-or-sponsor", label: "Sponsor a Workshop" },
+              { title: "Request a Workshop", description: "Request a session and a quote for your organization. Any fee is paid by the host or a sponsor, not participants.", href: "/contact#host-or-sponsor", label: "Request a Workshop" },
+              { title: "Sponsor a Workshop", description: "Cover delivery for a community group so participants can attend at no cost.", href: "/contact#sponsor-workshop", label: "Sponsor a Workshop" },
             ].map((option) => (
               <Card key={option.title} className="flex flex-col">
                 <CardHeader><CardTitle className="text-xl text-nextkey-purple">{option.title}</CardTitle></CardHeader>
