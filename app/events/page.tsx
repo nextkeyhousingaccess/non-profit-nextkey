@@ -21,6 +21,27 @@ export default function EventsPage() {
           </p>
         </div>
 
+        <section aria-labelledby="workshop-options" className="mb-12">
+          <h2 id="workshop-options" className="mb-3 text-3xl font-bold text-nextkey-purple">Community Workshops</h2>
+          <p className="mb-6 text-gray-700">Our in-person workshops are volunteer-led. Attend a scheduled community event, request a session for your organization, or sponsor education for your community.</p>
+          <div className="grid gap-4 md:grid-cols-3">
+            {[
+              { title: "Attend a Workshop", description: "Explore confirmed events below or share your interest in future sessions. Grant-funded and sponsored sessions may be offered at no cost.", href: "/contact", label: "Workshop Interest" },
+              { title: "Request a Workshop", description: "Bring housing education to your school, shelter or community organization. Delivery fees may apply.", href: "/contact#host-or-sponsor", label: "Request a Workshop" },
+              { title: "Sponsor a Workshop", description: "Help cover program delivery costs and expand access to community education.", href: "/contact#host-or-sponsor", label: "Sponsor a Workshop" },
+            ].map((option) => (
+              <Card key={option.title} className="flex flex-col">
+                <CardHeader><CardTitle className="text-xl text-nextkey-purple">{option.title}</CardTitle></CardHeader>
+                <CardContent className="flex flex-1 flex-col gap-4">
+                  <p className="text-gray-700">{option.description}</p>
+                  <Button asChild className="mt-auto h-auto min-h-11 whitespace-normal bg-nextkey-purple text-white hover:bg-purple-800"><a href={option.href}>{option.label}</a></Button>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+          <p className="mt-5 text-gray-700">Prefer to learn at your own pace? <a className="font-semibold text-nextkey-purple underline" href="https://www.nextkeyacademy.org/?view=public-pilot">Explore NextKey Academy</a>.</p>
+        </section>
+
         <div className="mb-16 overflow-hidden rounded-2xl">
           <WorkshopAnnouncement />
         </div>
