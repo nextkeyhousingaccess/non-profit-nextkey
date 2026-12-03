@@ -11,6 +11,7 @@ import { HowItWorks } from "@/components/HowItWorks";
 import { CurrentFocus } from "@/components/CurrentFocus";
 import { FAQ } from "@/components/FAQ";
 import { WorkshopAnnouncement } from "@/components/WorkshopAnnouncement";
+import { jamaicaSurvey } from "@/lib/jamaica-survey";
 
 
 export default function HomePage() {
@@ -71,7 +72,16 @@ export default function HomePage() {
           <p className="mb-6 max-w-3xl text-gray-700">
             Tell us what would help. Each optional survey takes about three minutes and helps Next Key plan future housing workshops and guides.
           </p>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <Card>
+              <CardContent className="flex h-full flex-col items-start gap-3 p-5">
+                <h3 className="text-xl font-semibold text-nextkey-purple">{jamaicaSurvey.name}</h3>
+                <p className="text-gray-700">{jamaicaSurvey.description}</p>
+                <Button asChild className="mt-auto min-h-11 whitespace-normal bg-nextkey-purple text-center text-white hover:bg-purple-800">
+                  <a href={jamaicaSurvey.url}>{jamaicaSurvey.label}</a>
+                </Button>
+              </CardContent>
+            </Card>
             <Card>
               <CardContent className="flex h-full flex-col items-start gap-3 p-5">
                 <h3 className="text-xl font-semibold text-nextkey-purple">For NYC Shelter Residents</h3>

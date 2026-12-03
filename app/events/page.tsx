@@ -5,6 +5,7 @@ import { Calendar, Clock } from "lucide-react"
 import { eventsPage } from "@/app/content/site"
 import { WorkshopAnnouncement } from "@/components/WorkshopAnnouncement"
 import { shelterSurveyUrl } from "@/lib/shelter-survey"
+import { jamaicaSurvey } from "@/lib/jamaica-survey"
 
 export const dynamic = "force-dynamic"
 
@@ -124,6 +125,16 @@ export default function EventsPage() {
           </p>
           <Button asChild className="min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
             <a href="https://docs.google.com/forms/d/e/1FAIpQLScThjmO9YhqidBc0F4cHoqiOoiSOTETIPernEL6qvqILcAyVw/viewform?usp=header">Take the landlord survey</a>
+          </Button>
+        </section>
+
+        <section id="jamaica-queens-survey" aria-labelledby="jamaica-survey-heading" className="mb-16 scroll-mt-28 rounded-2xl border border-purple-200 bg-purple-50 p-6 sm:p-8">
+          <h2 id="jamaica-survey-heading" className="mb-3 text-2xl font-bold text-nextkey-purple">{jamaicaSurvey.name}</h2>
+          <p className="mb-5 max-w-2xl text-gray-800">
+            {jamaicaSurvey.description} This optional survey takes about three minutes and does not ask for names or emails.
+          </p>
+          <Button asChild className="min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
+            <a href={jamaicaSurvey.url}>{jamaicaSurvey.label}</a>
           </Button>
         </section>
 

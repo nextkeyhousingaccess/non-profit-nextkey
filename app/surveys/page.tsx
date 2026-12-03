@@ -2,12 +2,13 @@ import type { Metadata } from "next"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { shelterSurveyUrl } from "@/lib/shelter-survey"
+import { jamaicaSurvey } from "@/lib/jamaica-survey"
 
 export const dynamic = "force-dynamic"
 
 export const metadata: Metadata = {
   title: "Community Needs Surveys | Next Key Housing Access Foundation",
-  description: "Help shape future housing workshops and guides. Choose the survey for NYC shelter residents, landlords and property managers, or shelter case managers.",
+  description: "Help shape future housing workshops and guides. Choose a survey for Jamaica, Queens residents, NYC shelter residents, landlords and property managers, or shelter case managers.",
 }
 
 export default function SurveysPage() {
@@ -20,6 +21,15 @@ export default function SurveysPage() {
         Tell us what would help. Each optional survey takes about three minutes and helps Next Key plan future housing workshops and guides. Choose the survey that fits your situation.
       </p>
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <Card id="jamaica-queens-survey" className="scroll-mt-28">
+          <CardContent className="flex h-full flex-col items-start gap-3 p-5 sm:p-6">
+            <h2 className="text-xl font-semibold text-nextkey-purple">{jamaicaSurvey.name}</h2>
+            <p className="text-gray-700">{jamaicaSurvey.description}</p>
+            <Button asChild className="mt-auto min-h-11 whitespace-normal rounded-xl bg-nextkey-purple text-center text-white hover:bg-purple-800">
+              <a href={jamaicaSurvey.url}>{jamaicaSurvey.label}</a>
+            </Button>
+          </CardContent>
+        </Card>
         {shelterSurveyOpen && (
           <Card>
             <CardContent className="flex h-full flex-col items-start gap-3 p-5 sm:p-6">
