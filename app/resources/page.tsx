@@ -481,19 +481,19 @@ export default function ResourcesPage() {
               <CardHeader>
                 <CardTitle className="text-xl text-nextkey-purple flex items-center gap-2">
                   <HelpCircle className="h-5 w-5" />
-                  NYC 311 Housing Assistance
+                  NYC Tenant Helpline
                 </CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-gray-700 mb-4">
-                  Get help with housing-related questions and connect with city services.
+                  NYC renters can call 311 and ask for the Tenant Helpline for help with tenant rights, eviction concerns, and local services.
                 </p>
                 <Button
                   asChild
                   className="w-full bg-nextkey-purple hover:bg-purple-800 text-white rounded-lg"
                 >
                   <a
-                    href="https://portal.311.nyc.gov/article/?kanumber=KA-02002"
+                    href="https://www.nyc.gov/site/mayorspeu/programs/tenant-support-unit.page"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2"
